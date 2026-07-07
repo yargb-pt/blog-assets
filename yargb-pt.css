@@ -1,0 +1,232 @@
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  .ybp {
+    --post-section-title-bg-gradient-amstradcpc: linear-gradient(to right, var(--post-section-title-bg-color) 85%, transparent, var(--post-section-title-bg-color) 97%),
+      linear-gradient(180deg, black 5%, 
+        white 5% 10%, transparent 10% 47.5%, 
+        white 47.5% 52.5%, transparent 52.5% 90%, 
+        white 90% 95%, 
+        black 95%),
+      linear-gradient(to right, var(--post-section-title-bg-color) 85%, 
+        white 85% 85.5%, darkred 85.5% 89%, 
+        white 89% 89.25%, green 89.25% 92.75%, 
+        white 92.75% 93%, blue 93% 96.5%, 
+        white 96.5% 97%, var(--post-section-title-bg-color) 97%);
+    --post-section-title-bg-gradient-commodore64: linear-gradient(to right, var(--post-section-title-bg-color) 85%, transparent, var(--post-section-title-bg-color) 95%),
+      linear-gradient(180deg, var(--post-section-title-bg-color) 11%, 
+        red 11% 25%, black 25% 27%, 
+        orange 27% 41%, black 41% 43%, 
+        yellow 43% 57%, black 57% 59%, 
+        green 59% 73%, black 73% 75%, 
+        blue 75% 89%,
+        var(--post-section-title-bg-color) 89%);
+    --post-section-title-bg-gradient-zxspectrum: linear-gradient(180deg, var(--post-section-title-bg-color) 0 10%, transparent 10% 90%, var(--post-section-title-bg-color) 90%),
+      linear-gradient(to right, var(--post-section-title-bg-color) 86%, transparent, var(--post-section-title-bg-color) 100%),
+      linear-gradient(135deg, var(--post-section-title-bg-color) 87%, 
+        red 87% 89%, 
+        yellow 89% 91%, 
+        lime 91% 93%, 
+        cyan 93% 95%, 
+        var(--post-section-title-bg-color) 95%);
+    --post-section-title-bg-gradient-msx: linear-gradient(to right, var(--post-section-title-bg-color) 85%, transparent, var(--post-section-title-bg-color) 97%),
+      linear-gradient(90deg, var(--post-section-title-bg-color) 86%, 
+        #00b7ef 86% 89%,
+        #002164 89% 92%,
+        #e20613 92% 95%,
+        var(--post-section-title-bg-color) 95%);
+    --post-section-title-bg-gradient-atari: linear-gradient(to right, var(--post-section-title-bg-color) 85%, transparent, var(--post-section-title-bg-color) 95%),
+      linear-gradient(180deg, var(--post-section-title-bg-color) 0% 5%, 
+        #f20000 5% 35%,
+        #f2a200 35% 65%,
+        #f2f200 65% 90%,
+        var(--post-section-title-bg-color) 95%);
+  }
+
+  .ybp {
+    background: linear-gradient(to bottom, var(--post-bg-color1), var(--post-bg-color2), var(--post-bg-color3));
+    color: var(--post-text-color);
+    font-size: small;
+    padding: 1rem;
+    border-radius: 0.5rem;
+    text-align: justify;
+    a {
+      display: inline-block;
+      font-size: inherit;
+      color: var(--post-link-color);
+      transition: font-size 0.2s ease;
+      &:visited { color: var(--post-link-color); }
+      &:hover { transform: scale(1.1); }
+    }
+  }
+
+  .ybp__section {
+  }
+  .ybp__section--title {
+    color: var(--post-link-color);
+    font-size: inherit;
+    font-variant: small-caps;
+    background: var(--post-section-title-bg-gradient-zxspectrum);
+    padding: 0 0.5rem;
+    border: 1px solid #222;
+    border-radius: 0.5rem;
+    box-shadow: 0 2px 6px rgb(255, 255, 255, 0.8);
+    text-shadow: 1px 1px 0px #000000;
+  }
+  .ybp__section--hidden {
+    display: none !important;
+  }
+  .ybp__section--menu {
+    display: flex;
+    justify-content: right;
+    align-items: right;
+    gap: 0.25rem;
+  }
+  .ybp__section--banner {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 1rem 0px;
+    img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 0.5rem;
+    }
+  }
+  .ybp__section--credits {
+    font-size: inherit;
+  }
+  .ybp__section--credits-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    padding: 0.5rem;
+    background: transparent;
+    .item {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.25rem;
+    }
+    .label { min-width: 110px; }
+    .sublabel { min-width: 100px; }
+    .values-group {
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      overflow: hidden;
+    }
+    .value {
+      display: block;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+  }
+  .ybp__section--review {
+    display: block;
+    @media (min-width: 1024px) {
+      display: flow-root; 
+    }
+  }
+  .ybp__section--review-loading-screen {
+    display: block;
+    width: 95%;
+    margin: auto;
+    padding: 0.25rem;
+    border-radius: 0.5rem;
+    border: 1px solid var(--post-link-color);
+    @media (min-width: 1024px) {
+      width: 50%;
+      aspect-ratio: 4 / 3;
+      margin: auto;
+      /* margin: 0.4rem 0.75rem 0.25rem 0; */
+    }
+  }
+  .ybp__section--review-list {
+    display: flex;
+    gap: 0.5rem; 
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0;
+    list-style: none;
+    box-sizing: border-box;
+    .ybp__section--review-list-item {
+      flex:1;
+      min-width: 0;
+      position: relative;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      background-color: #4a4a4a; 
+      border: 2px solid #4a4a4a;
+      border-bottom-color: #2a2a2a;
+      border-right-color: #2a2a2a;
+      box-sizing: border-box;
+      &::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        border-radius: 6px;
+        pointer-events: none;
+        background: linear-gradient(
+          135deg,
+          rgba(255, 255, 255, 0.20) 0%,
+          rgba(255, 255, 255, 0.05) 35%,
+          rgba(255, 255, 255, 0.00) 60%
+        );
+        background: radial-gradient(
+          circle at center,
+          rgba(255,255,255,0.08) 0%,
+          rgba(0,0,0,0.35) 70%
+        );
+        mix-blend-mode: screen;
+        opacity: 0.35;
+      }
+      &::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        border-radius: 6px;
+        pointer-events: none;
+        background: repeating-linear-gradient(
+          to bottom,
+          rgba(0,0,0,0.25) 0px,
+          rgba(0,0,0,0.25) 2px,
+          rgba(0,0,0,0) 3px
+        );
+        opacity: 0.4;
+      }
+      img {
+        display: block;
+        width: 100%;
+        aspect-ratio: 4/3;
+        object-fit: cover;
+        border-radius: inherit;
+      }
+    }
+  }
+
+  .ybp__to-top {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #222;
+    color: #fff !important;
+    padding: 6px 10px;
+    font-size: x-small;
+    border-radius: 4px;
+    text-decoration: none !important;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s ease;
+    border: 1px solid #555;
+    z-index: 9999;
+    &.visible {
+      opacity: 0.85;
+      pointer-events: auto;
+    }
+    &:hover {
+      background: #333;
+    }
+  }
