@@ -68,7 +68,6 @@
     color: var(--post-link-color);
     font-size: inherit;
     font-variant: small-caps;
-    background: var(--post-section-title-bg-gradient-zxspectrum);
     padding: 0 0.5rem;
     border: 1px solid #222;
     border-radius: 0.5rem;
