@@ -56,9 +56,9 @@
       display: inline-block;
       font-size: inherit;
       color: var(--post-link-color);
-      transition: font-size 0.2s ease;
+      transition: transform 0.2s ease;
       &:visited { color: var(--post-link-color); }
-      &:hover { transform: scale(1.1); }
+      &:hover { transform: scale(1.075); }
     }
   }
 
