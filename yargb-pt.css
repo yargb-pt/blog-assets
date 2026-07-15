@@ -56,9 +56,9 @@
       display: inline-block;
       font-size: inherit;
       color: var(--post-link-color);
-      transition: transform 0.2s ease;
+      /*transition: transform 0.2s ease;*/
       &:visited { color: var(--post-link-color); }
-      &:hover { transform: scale(1.075); }
+      &:hover { /* transform: scale(1.075); */ }
     }
   }
 
@@ -205,7 +205,13 @@
       }
     }
   }
-
+  .ybp__section--footer p {
+    text-align: right; 
+    font-family: inherit; 
+    font-size: 0.65rem; 
+    font-style: italic; 
+    line-height: 1.4;
+  }
   .ybp__to-top {
     position: fixed;
     bottom: 20px;
