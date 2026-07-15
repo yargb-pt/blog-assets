@@ -41,14 +41,11 @@ function ShowSelectedLanguage(language) {
       section.classList.add('ybp__section--hidden');
     }
   });
+  // Set subtitle
   const dataSource = document.getElementById('ybp-custom-subtitles');
   const subtitleTarget = document.getElementById('ybp-post-subtitle');
-
   if (dataSource && subtitleTarget) {
-      // Vai buscar o atributo correspondente ao idioma (data-sub-pt ou data-sub-en)
-      const newSubtitle = dataSource.getAttribute(`data-sub-${language}`);
-      
-      // Injeta o texto no topo do post
+      const newSubtitle = dataSource.getAttribute(`data-sub-${language}`);      
       subtitleTarget.textContent = newSubtitle || "";
   }
 }
@@ -56,4 +53,17 @@ function ShowSelectedLanguage(language) {
 const originalSnippetText = document.getElementById('original-snippet-text').innerHTML;
 document.querySelectorAll('.copy-snippet-text').forEach(span => {
   span.innerHTML = originalSnippetText;
+});
+// hifens não quebráveis
+window.addEventListener('DOMContentLoaded', () => {  
+  const substituirHifens = (elemento) => {
+    elemento.childNodes.forEach(node => {
+      if (node.nodeType === Node.TEXT_NODE) {
+        node.textContent = node.textContent.replace(/(?<=[\w\d])-(?=[\w\d])/g, '\u2011');
+      } else if (node.nodeType === Node.ELEMENT_NODE && node.nodeName !== 'SCRIPT' && node.nodeName !== 'STYLE') {
+        substituirHifens(node);
+      }
+    });
+  };
+  document.querySelectorAll('p, h1, h2, h3, h4, h5, h6, li').forEach(substituirHifens);
 });
