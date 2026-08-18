@@ -80,4 +80,15 @@ document.addEventListener("DOMContentLoaded", () => {
   };
   document.querySelectorAll('p, h1, h2, h3, h4, h5, h6, li').forEach(substituirHifens);
 
+  // 6. Web Component (imagens com link automático)
+  if (!customElements.get('img-link')) {
+    customElements.define('img-link', class extends HTMLElement {
+      connectedCallback() {
+        const src = this.getAttribute('src') || '';
+        const alt = this.getAttribute('alt') || '';
+        this.innerHTML = `<a href="${src}" target="_blank" rel="noopener noreferrer"><img src="${src}" alt="${alt}"></a>`;
+      }
+    });
+  }
+  
 });
