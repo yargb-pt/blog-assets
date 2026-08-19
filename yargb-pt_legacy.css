@@ -1,0 +1,112 @@
+/* Esconde "READ MORE/LER MAIS" nos snippets /*
+
+.jump-link.flat-button.ripple {
+  font-size: small;
+  display: none !important;
+}
+
+/* Modifica o tamanho da data nos posts /*
+
+.post-header-line-1 .byline {
+  line-height: 0px;
+  font-size: small;
+}
+
+/* === IMAGEM BANNER === */
+
+.header-widget img {
+  max-height: 250px !important;
+  width: auto !important;
+  display: block !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+  object-fit: contain;
+}
+
+/* === LINKS EXTERNOS === */
+
+.post-body a[href^="http"]:not([href*="://blogspot.com"]):not([href*="yargb-pt.blogspot.com"])::after {
+    content: '\00a0\2197'; 
+    font-size: 0.8rem;
+    opacity: 1;
+    text-decoration: none;
+    display: inline-block;
+}
+.post-body a:has(img)::after {
+    content: "" !important;
+    display: none !important;
+    margin: 0 !important;
+}
+
+/* === SNIPPET/POST ONLY === */
+
+.view-type-item [id^="post-snippet-"], 
+.item-view .yargb-snippet-only {
+  display: none !important;
+  visibility: hidden !important;
+  height: 0 !important;
+  overflow: hidden !important;
+}
+.view-type-index .yargb-post-only,
+.index-view .yargb-post-only {
+  display: none !important;
+}
+
+/* === BADGES === */
+
+.badges-container {
+  position: absolute;
+  bottom: 0px;
+  left: 0px;
+  display: flex;
+  flex-direction: row;
+  gap: 5px;
+  z-index: 20;
+}
+.post-badge {
+  padding: 4px 8px;
+  font-size: 9px;
+  font-weight: bold;
+  color: #000;
+  border-radius: 4px;
+  text-transform: uppercase;
+  opacity: 0.8;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.15);
+}
+.badge-amstradcpc { background-color: #000080; color: #FFFF00; }
+.badge-commodore64 { background-color: #40318D; color: #D6CCFF; }
+.badge-zxspectrum { background-color: #D8D8D8; color: #000; }
+.badge-msx { background-color: #5955E0; color: #FFF; }
+.badge-atari { background-color: #0000AA; color: #FFF; }
+
+/* === CONTACT FORM === */
+
+#ContactForm1 {
+    display: none !important;
+}
+
+/* === POSTS === */
+
+.blog-posts .post-outer-container { 
+  border-radius: 8px !important;
+  box-shadow: 0 2px 6px rgb(255, 255, 255, 1)  !important; 
+}
+
+/* ----------------------------------------------- */
+/* --- Código antigo (fica para posts antigos) --- */
+/* ----------------------------------------------- */
+
+/* Apenas mostra nos snippets  */
+.post-body .yargb__snippet {
+  display: none;
+}
+
+/* Esconde a imagem dentro do post completo */
+.post-body .yargb__snippet-image {
+  display: none;
+}
+
+/* Mostra a imagem nos snippets */
+.snippet-only {
+  display: block;
+}
