@@ -1,11 +1,11 @@
-/* Esconde "READ MORE/LER MAIS" nos snippets /*
+/* Esconde "READ MORE/LER MAIS" nos snippets */
 
 .jump-link.flat-button.ripple {
   font-size: small;
   display: none !important;
 }
 
-/* Modifica o tamanho da data nos posts /*
+/* Modifica o tamanho da data nos posts */
 
 .post-header-line-1 .byline {
   line-height: 0px;
