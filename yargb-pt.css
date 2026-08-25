@@ -31,7 +31,8 @@
         lime 91% 93%, 
         cyan 93% 95%, 
         var(--post-section-title-bg-color) 95%);
-    --post-section-title-bg-gradient-msx: linear-gradient(to right, var(--post-section-title-bg-color) 85%, transparent, var(--post-section-title-bg-color) 97%),
+    --post-section-title-bg-gradient-msx: linear-gradient(180deg, var(--post-section-title-bg-color) 0 10%, transparent 10% 90%, var(--post-section-title-bg-color) 90%),,
+      linear-gradient(to right, var(--post-section-title-bg-color) 85%, transparent, var(--post-section-title-bg-color) 97%),
       linear-gradient(90deg, var(--post-section-title-bg-color) 86%, 
         #00b7ef 86% 89%,
         #002164 89% 92%,
